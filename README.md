@@ -3,6 +3,8 @@
 A local installer/remover/status checker for the Microsoft Edge WebView2 **Fixed Version Runtime**.\
 Useful for when you removed **Edge** or have **Windows Update** disabled.
 
+### Latest release: [Download](https://github.com/3nly/WebView2-Runtime-Manager/releases/latest)
+
 ## Features
 
 - **Install** from a local `.cab` file or download the latest from Microsoft
